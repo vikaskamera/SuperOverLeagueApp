@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.super-over-league-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  min-height: 100vh;
+}
+
+.heading {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: 700;
+}
+
+@media screen and (min-height: 768px) {
+  .heading {
+    font-size: 52px;
+  }
+}
+
+.team-logo {
+  width: 150px;
+  height: 150px;
+}
+
+@media screen and (min-height: 768px) {
+  .team-logo {
+    width: 250px;
+    height: 250px;
+  }
+}
