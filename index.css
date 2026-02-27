@@ -22,7 +22,7 @@ body {
   font-weight: 700;
 }
 
-@media screen and (min-height: 768px) {
+@media screen and (min-width: 768px) {
   .heading {
     font-size: 52px;
   }
@@ -33,7 +33,7 @@ body {
   height: 150px;
 }
 
-@media screen and (min-height: 768px) {
+@media screen and (min-width: 768px) {
   .team-logo {
     width: 250px;
     height: 250px;
